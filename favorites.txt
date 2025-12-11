@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 1. pasta 
 2. pizaa
 3. camoflage
+=======
+1. Interstellar
+2. Oppenhimer
+3. Inception
+>>>>>>> movies
